@@ -50,10 +50,10 @@ Read the `In-force:` trailer for the day decided, not the commit date.
 12 files here are the same decision as another file here, and are now listed in `decision-relations.tsv` as `same-decision-as` the file kept: one decision printed in two reporters (an official and a regional reporter, such as 604 Pa. 242 and 985 A.2d 955), each a CAP case with its own CAP id (9), or two CAP records of one case under one citation (3). Both files are kept; the kept file is the one other rows already keep, else the official reporter's, else the earlier added; decision-index.tsv now gives the other file's citations, docket and CAP id to the kept file. A pair is matched by the same day decided, a citation, docket or name in common, and the same opinion text (head matter left out): similarity of at least 0.8 over the first 4,000 characters, or one text inside the other; orders shorter than 300 characters only with the same docket on both, and never where both give dockets with no number in common.
 
 ## Rulings added on 2 January 2027
-6,422 rulings since 2000 that CAP does not hold, up to 2026-12-22: Wisconsin Supreme Court. Each is one file and one commit, dated the day decided, after the
-earlier history. The repository now holds 46,271 decisions.
+6,431 rulings since 2000 that CAP does not hold, up to 2026-12-22: Wisconsin Supreme Court. Each is one file and one commit, dated the day decided, after the
+earlier history. The repository now holds 46,280 decisions.
 
-- 6,422 from CourtListener bulk data of 31 December 2026 (Free Law Project), free of known copyright restrictions
+- 6,431 from CourtListener bulk data of 31 December 2026 (Free Law Project), free of known copyright restrictions
 
 - `source` and `source_url` in the front matter say where each text comes from. The texts are unchanged, apart from line ends.
 - `precedential_status` is CourtListener's. Many of these are short orders or unpublished rulings, so look at it before you cite one.

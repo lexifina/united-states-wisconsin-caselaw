@@ -61,6 +61,7 @@ for c in CS:
         if k in I: rows[k].append(r)
 HD={'010combined':'Opinion','015unamimous':'Unanimous opinion','020lead':'Majority','025plurality':'Plurality','030concurrence':'Concurrence','035concurrenceinpart':'Concurrence in part','040dissent':'Dissent','050addendum':'Addendum','070rehearing':'Rehearing'}
 rk=json.load(open('pub/robots_ok.json')) if os.path.exists('pub/robots_ok.json') else []; rk=set(rk)
+HAVE={l.split('\t')[0]:l.split('\t')[1] for l in '\n'.join(git('show','main:'+x) for x in git('ls-tree','--name-only','main').split() if x.startswith('decision-index')).split('\n') if re.match(r'(?:cl|ls)-\w+\t',l)} # rulings an earlier run added
 n=collections.Counter(); add=[]; log=open(f'pub/log/{NAME}.tsv','w',encoding='utf8')
 say=lambda i,w,x='':(n.update([w]),log.write(f'{i}\t{I[i][1]}\t{I[i][2]}\t{w}\t{x}\n'))
 for i,a in I.items():
@@ -68,6 +69,8 @@ for i,a in I.items():
     if not R: say(i,'no text row'); continue
     if i.isdigit() and i not in blk: say(i,'hold: no privacy flag found'); continue
     if blk.get(i) or not i.isdigit() and (a[1],DN(a[3])) in bd: say(i,'hold: kept out of search engines at CourtListener'); continue
+    g=f'cl-{i}' if i.isdigit() else 'ls-'+hashlib.sha1(i.encode()).hexdigest()[:12]
+    if g in HAVE: say(i,'already public',HAVE[g]); continue
     if i.startswith('cap-'): say(i,'already public'); continue
     if a[7].startswith(HOLD) or any(h in a[7] for h in HOLD): say(i,'hold: private collection'); continue
     if not i.isdigit(): # the address decides, not the label: no republisher's copy, and a court website only where its terms were read
@@ -87,6 +90,8 @@ for i,a in I.items():
         if p not in F: continue
         nm,d,dk,t,k=F[p]; same=len(s&t)/max(1,min(len(s),len(t))); x,y=set(NN(nm)),set(NN(a[4])); name=len(x&y)/max(1,min(len(x),len(y))); dq=bool(set(re.findall(r'\d{2,}',dk))&set(re.findall(r'\d{2,}',a[3])))
         # the same ruling: the same words in a text of some length; or the same case on the same day with the docket or much of the text
+        cov=len(s&t)/max(1,len(s)) # how much of our text the file has: a one-line table entry, a stock order or an earlier version is not this ruling
+        if len(w)>=150 and not (cov>=.6 or (name>=.5 and cov>=.3)): continue
         if (same>=.6 and min(len(w),k)>=120 and min(len(w),k)/max(len(w),k)>.25) or (same>=.5 and name>=.5 and abs((datetime.date.fromisoformat((d+'-01-01')[:10])-datetime.date.fromisoformat(a[2])).days)<=31) or (d==a[2] and name>=.5 and (dq or same>=.2)): hit=p; break
     if hit: say(i,'already public',hit); continue
     add.append((a[2],i,a,R,w))

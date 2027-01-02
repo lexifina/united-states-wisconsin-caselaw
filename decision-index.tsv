@@ -46,6 +46,7 @@ reference	path
 00-1426-D	decisions/wisconsin-supreme-court/2004/269-Wis-2d-172.md
 00-1487-D	decisions/wisconsin-supreme-court/2000/239-Wis-2d-269.md
 00-1503-D	decisions/wisconsin-supreme-court/2002/251-Wis-2d-1.md
+00-1503-D	decisions/wisconsin-supreme-court/2003/2003-WI-101.md
 00-1503-D	decisions/wisconsin-supreme-court/2003/263-Wis-2d-517.md
 00-1563-CR	decisions/wisconsin-supreme-court/2002/249-Wis-2d-586.md
 00-1570-CR	decisions/wisconsin-supreme-court/2002/253-Wis-2d-527.md
@@ -380,6 +381,7 @@ reference	path
 02-3208	decisions/wisconsin-supreme-court/2004/276-Wis-2d-4.md
 02-3244-D	decisions/wisconsin-supreme-court/2003/258-Wis-2d-650.md
 02-3268-D	decisions/wisconsin-supreme-court/2003/258-Wis-2d-647.md
+02-3293	decisions/wisconsin-supreme-court/2004/2004-WI-81.md
 02-3293	decisions/wisconsin-supreme-court/2004/273-Wis-2d-103.md
 02-3314-D	decisions/wisconsin-supreme-court/2004/275-Wis-2d-116.md
 02-3327-D	decisions/wisconsin-supreme-court/2005/278-Wis-2d-237.md
@@ -399,6 +401,7 @@ reference	path
 03-0255-D	decisions/wisconsin-supreme-court/2003/2003-WI-18.md
 03-0255-D	decisions/wisconsin-supreme-court/2003/260-Wis-2d-1.md
 03-0263-D	decisions/wisconsin-supreme-court/2003/265-Wis-2d-391.md
+03-0273-D	decisions/wisconsin-supreme-court/2003/2003-WI-25.md
 03-0273-D	decisions/wisconsin-supreme-court/2003/260-Wis-2d-274.md
 03-0327	decisions/wisconsin-supreme-court/2005/278-Wis-2d-283.md
 03-0349-D	decisions/wisconsin-supreme-court/2005/278-Wis-2d-1.md
@@ -17293,6 +17296,7 @@ reference	path
 2000 WI 30	decisions/wisconsin-supreme-court/2000/233-Wis-2d-428.md
 2000 WI 31	decisions/wisconsin-supreme-court/2000/233-Wis-2d-467.md
 2000 WI 32	decisions/wisconsin-supreme-court/2000/233-Wis-2d-464.md
+2000 WI 34	decisions/wisconsin-supreme-court/2000/2000-WI-34.md
 2000 WI 34	decisions/wisconsin-supreme-court/2000/234-Wis-2d-170.md
 2000 WI 35	decisions/wisconsin-supreme-court/2000/234-Wis-2d-154.md
 2000 WI 37	decisions/wisconsin-supreme-court/2000/234-Wis-2d-528.md
@@ -17549,6 +17553,7 @@ reference	path
 2002 WI 4	decisions/wisconsin-supreme-court/2002/249-Wis-2d-538.md
 2002 WI 40	decisions/wisconsin-supreme-court/2002/252-Wis-2d-103.md
 2002 WI 41	decisions/wisconsin-supreme-court/2002/252-Wis-2d-114.md
+2002 WI 42	decisions/wisconsin-supreme-court/2002/2002-WI-42.md
 2002 WI 42	decisions/wisconsin-supreme-court/2002/252-Wis-2d-145.md
 2002 WI 43	decisions/wisconsin-supreme-court/2002/252-Wis-2d-133.md
 2002 WI 44	decisions/wisconsin-supreme-court/2002/252-Wis-2d-228.md
@@ -17640,6 +17645,7 @@ reference	path
 2002AP875-D	decisions/wisconsin-supreme-court/2013/347-Wis-2d-604.md
 2003 WI 10	decisions/wisconsin-supreme-court/2003/259-Wis-2d-523.md
 2003 WI 100	decisions/wisconsin-supreme-court/2003/263-Wis-2d-544.md
+2003 WI 101	decisions/wisconsin-supreme-court/2003/2003-WI-101.md
 2003 WI 101	decisions/wisconsin-supreme-court/2003/263-Wis-2d-517.md
 2003 WI 102	decisions/wisconsin-supreme-court/2003/263-Wis-2d-678.md
 2003 WI 103	decisions/wisconsin-supreme-court/2003/263-Wis-2d-709.md
@@ -17704,6 +17710,7 @@ reference	path
 2003 WI 22	decisions/wisconsin-supreme-court/2003/260-Wis-2d-46.md
 2003 WI 23	decisions/wisconsin-supreme-court/2003/260-Wis-2d-62.md
 2003 WI 24	decisions/wisconsin-supreme-court/2003/260-Wis-2d-71.md
+2003 WI 25	decisions/wisconsin-supreme-court/2003/2003-WI-25.md
 2003 WI 25	decisions/wisconsin-supreme-court/2003/260-Wis-2d-274.md
 2003 WI 26	decisions/wisconsin-supreme-court/2003/260-Wis-2d-604.md
 2003 WI 27	decisions/wisconsin-supreme-court/2003/260-Wis-2d-277.md
@@ -18067,6 +18074,7 @@ reference	path
 2004 WI 79	decisions/wisconsin-supreme-court/2004/273-Wis-2d-76.md
 2004 WI 8	decisions/wisconsin-supreme-court/2004/268-Wis-2d-360.md
 2004 WI 80	decisions/wisconsin-supreme-court/2004/273-Wis-2d-1.md
+2004 WI 81	decisions/wisconsin-supreme-court/2004/2004-WI-81.md
 2004 WI 81	decisions/wisconsin-supreme-court/2004/273-Wis-2d-103.md
 2004 WI 82	decisions/wisconsin-supreme-court/2004/273-Wis-2d-287.md
 2004 WI 83	decisions/wisconsin-supreme-court/2004/273-Wis-2d-279.md
@@ -18685,6 +18693,7 @@ reference	path
 2005AP1629	decisions/wisconsin-supreme-court/2007/2007-WI-59--cl-2077254.md
 2005AP1629	decisions/wisconsin-supreme-court/2008/308-Wis-2d-558.md
 2005AP1635-CR	decisions/wisconsin-supreme-court/2007/2007-WI-61--cl-2231233.md
+2005AP1638	decisions/wisconsin-supreme-court/2007/2007-WI-124.md
 2005AP1638	decisions/wisconsin-supreme-court/2007/2007-WI-59--cl-2079272.md
 2005AP1638	decisions/wisconsin-supreme-court/2007/305-Wis-2d-68.md
 2005AP1655	decisions/wisconsin-supreme-court/2006/2006-WI-108--cl-1233807.md
@@ -20812,6 +20821,7 @@ reference	path
 2007 WI 121	decisions/wisconsin-supreme-court/2007/305-Wis-2d-34.md
 2007 WI 122	decisions/wisconsin-supreme-court/2007/2007-WI-122.md
 2007 WI 123	decisions/wisconsin-supreme-court/2007/305-Wis-2d-48.md
+2007 WI 124	decisions/wisconsin-supreme-court/2007/2007-WI-124.md
 2007 WI 124	decisions/wisconsin-supreme-court/2007/305-Wis-2d-68.md
 2007 WI 125	decisions/wisconsin-supreme-court/2007/305-Wis-2d-65.md
 2007 WI 126	decisions/wisconsin-supreme-court/2007/305-Wis-2d-71.md
@@ -27576,8 +27586,10 @@ reference	path
 2012 WI App 24	decisions/wisconsin-supreme-court/2012/339-Wis-2d-399.md
 2012 WI App 25	decisions/wisconsin-supreme-court/2012/339-Wis-2d-442.md
 2012 WI App 26	decisions/wisconsin-supreme-court/2012/339-Wis-2d-336.md
+2012AP000392	decisions/wisconsin-supreme-court/2014/2012AP000392--cl-2651359.md
 2012AP000931-D	decisions/wisconsin-supreme-court/2018/2012AP000931-D--cl-4473500.md
 2012AP001652	decisions/wisconsin-supreme-court/2014/2012AP001652--cl-2744820.md
+2012AP002566	decisions/wisconsin-supreme-court/2014/2012AP002566--cl-2740254.md
 2012AP1044-D	decisions/wisconsin-supreme-court/2012/344-Wis-2d-20.md
 2012AP1047	decisions/wisconsin-supreme-court/2014/356-Wis-2d-405.md
 2012AP122	decisions/wisconsin-supreme-court/2014/355-Wis-2d-258.md
@@ -28411,6 +28423,7 @@ reference	path
 2016AP000085-D	decisions/wisconsin-supreme-court/2021/2021-WI-74.md
 2016AP000238-CR	decisions/wisconsin-supreme-court/2018/2016AP000238-CR--cl-4457848.md
 2016AP000308-CR	decisions/wisconsin-supreme-court/2021/2021-WI-64.md
+2016AP000493	decisions/wisconsin-supreme-court/2019/2019-WI-46.md
 2016AP000866-CR	decisions/wisconsin-supreme-court/2018/2016AP000866-CR--cl-4460471.md
 2016AP001259-D	decisions/wisconsin-supreme-court/2020/2020-WI-86.md
 2016AP001276-CR	decisions/wisconsin-supreme-court/2019/2016AP001276-CR--cl-4611747.md
@@ -31130,6 +31143,7 @@ reference	path
 2019 WI 42	decisions/wisconsin-supreme-court/2019/926-N-W-2d-167.md
 2019 WI 43	decisions/wisconsin-supreme-court/2019/926-N-W-2d-184.md
 2019 WI 45	decisions/wisconsin-supreme-court/2019/926-N-W-2d-157.md
+2019 WI 46	decisions/wisconsin-supreme-court/2019/2019-WI-46.md
 2019 WI 46	decisions/wisconsin-supreme-court/2019/926-N-W-2d-756.md
 2019 WI 47	decisions/wisconsin-supreme-court/2019/926-N-W-2d-710.md
 2019 WI 48	decisions/wisconsin-supreme-court/2019/926-N-W-2d-742.md
@@ -44311,6 +44325,7 @@ reference	path
 234 Wis. 287	decisions/wisconsin-supreme-court/1940/234-Wis-287.md
 234 Wis. 290	decisions/wisconsin-supreme-court/1940/234-Wis-290.md
 234 Wis. 2d 154	decisions/wisconsin-supreme-court/2000/234-Wis-2d-154.md
+234 Wis. 2d 170	decisions/wisconsin-supreme-court/2000/2000-WI-34.md
 234 Wis. 2d 170	decisions/wisconsin-supreme-court/2000/234-Wis-2d-170.md
 234 Wis. 2d 528	decisions/wisconsin-supreme-court/2000/234-Wis-2d-528.md
 234 Wis. 2d 550	decisions/wisconsin-supreme-court/2000/234-Wis-2d-550.md
@@ -47488,6 +47503,7 @@ reference	path
 252 Wis. 2d 103	decisions/wisconsin-supreme-court/2002/252-Wis-2d-103.md
 252 Wis. 2d 114	decisions/wisconsin-supreme-court/2002/252-Wis-2d-114.md
 252 Wis. 2d 133	decisions/wisconsin-supreme-court/2002/252-Wis-2d-133.md
+252 Wis. 2d 145	decisions/wisconsin-supreme-court/2002/2002-WI-42.md
 252 Wis. 2d 145	decisions/wisconsin-supreme-court/2002/252-Wis-2d-145.md
 252 Wis. 2d 228	decisions/wisconsin-supreme-court/2002/252-Wis-2d-228.md
 252 Wis. 2d 26	decisions/wisconsin-supreme-court/2002/252-Wis-2d-26.md
@@ -48838,6 +48854,7 @@ reference	path
 260 Wis. 2d 238	decisions/wisconsin-supreme-court/2003/260-Wis-2d-238.md
 260 Wis. 2d 24	decisions/wisconsin-supreme-court/2003/260-Wis-2d-24.md
 260 Wis. 2d 253	decisions/wisconsin-supreme-court/2003/260-Wis-2d-253.md
+260 Wis. 2d 274	decisions/wisconsin-supreme-court/2003/2003-WI-25.md
 260 Wis. 2d 274	decisions/wisconsin-supreme-court/2003/260-Wis-2d-274.md
 260 Wis. 2d 277	decisions/wisconsin-supreme-court/2003/260-Wis-2d-277.md
 260 Wis. 2d 279	decisions/wisconsin-supreme-court/2003/260-Wis-2d-279.md
@@ -49260,6 +49277,7 @@ reference	path
 263 Wis. 2d 434	decisions/wisconsin-supreme-court/2003/263-Wis-2d-434.md
 263 Wis. 2d 475	decisions/wisconsin-supreme-court/2003/263-Wis-2d-475.md
 263 Wis. 2d 496	decisions/wisconsin-supreme-court/2003/263-Wis-2d-496.md
+263 Wis. 2d 517	decisions/wisconsin-supreme-court/2003/2003-WI-101.md
 263 Wis. 2d 517	decisions/wisconsin-supreme-court/2003/263-Wis-2d-517.md
 263 Wis. 2d 520	decisions/wisconsin-supreme-court/2003/263-Wis-2d-520.md
 263 Wis. 2d 544	decisions/wisconsin-supreme-court/2003/263-Wis-2d-544.md
@@ -50738,6 +50756,7 @@ reference	path
 273 Wis. 29	decisions/wisconsin-supreme-court/1956/273-Wis-29.md
 273 Wis. 293	decisions/wisconsin-supreme-court/1956/273-Wis-293.md
 273 Wis. 2d 1	decisions/wisconsin-supreme-court/2004/273-Wis-2d-1.md
+273 Wis. 2d 103	decisions/wisconsin-supreme-court/2004/2004-WI-81.md
 273 Wis. 2d 103	decisions/wisconsin-supreme-court/2004/273-Wis-2d-103.md
 273 Wis. 2d 106	decisions/wisconsin-supreme-court/2004/273-Wis-2d-106.md
 273 Wis. 2d 136	decisions/wisconsin-supreme-court/2004/273-Wis-2d-136.md
@@ -59542,6 +59561,7 @@ reference	path
 386 Wis. 2d 449	decisions/wisconsin-supreme-court/2019/926-N-W-2d-710.md
 386 Wis. 2d 495	decisions/wisconsin-supreme-court/2019/926-N-W-2d-157.md
 386 Wis. 2d 50	decisions/wisconsin-supreme-court/2019/924-N-W-2d-799.md
+386 Wis. 2d 515	decisions/wisconsin-supreme-court/2019/2019-WI-46.md
 386 Wis. 2d 515	decisions/wisconsin-supreme-court/2019/926-N-W-2d-756.md
 386 Wis. 2d 522	decisions/wisconsin-supreme-court/2019/927-N-W-2d-906--cap-12562687.md
 386 Wis. 2d 522	decisions/wisconsin-supreme-court/2019/927-N-W-2d-906--cap-12562689.md
@@ -66610,6 +66630,7 @@ reference	path
 608 N.W.2d 679	decisions/wisconsin-supreme-court/2000/233-Wis-2d-428.md
 608, 609 (1974)	decisions/wisconsin-supreme-court/1975/70-Wis-2d-691.md
 609 N.W.2d 162	decisions/wisconsin-supreme-court/2000/233-Wis-2d-467.md
+609 N.W.2d 166	decisions/wisconsin-supreme-court/2000/2000-WI-34.md
 609 N.W.2d 166	decisions/wisconsin-supreme-court/2000/234-Wis-2d-170.md
 609 N.W.2d 464	decisions/wisconsin-supreme-court/2000/234-Wis-2d-154.md
 609 N.W.2d 471	decisions/wisconsin-supreme-court/2000/233-Wis-2d-464.md
@@ -67656,6 +67677,7 @@ reference	path
 643 N.W.2d 777	decisions/wisconsin-supreme-court/2002/252-Wis-2d-499.md
 643 N.W.2d 83	decisions/wisconsin-supreme-court/2002/252-Wis-2d-86.md
 643 N.W.2d 87	decisions/wisconsin-supreme-court/2002/252-Wis-2d-94.md
+643 N.W.2d 92	decisions/wisconsin-supreme-court/2002/2002-WI-42.md
 643 N.W.2d 92	decisions/wisconsin-supreme-court/2002/252-Wis-2d-145.md
 644 N.W.2d 236	decisions/wisconsin-supreme-court/2002/252-Wis-2d-544.md
 644 N.W.2d 649	decisions/wisconsin-supreme-court/2002/252-Wis-2d-561.md
@@ -67993,6 +68015,7 @@ reference	path
 659 N.W.2d 66	decisions/wisconsin-supreme-court/2003/260-Wis-2d-238.md
 659 N.W.2d 73	decisions/wisconsin-supreme-court/2003/260-Wis-2d-253.md
 659 N.W.2d 82	decisions/wisconsin-supreme-court/2003/260-Wis-2d-426.md
+659 N.W.2d 874	decisions/wisconsin-supreme-court/2003/2003-WI-25.md
 659 N.W.2d 874	decisions/wisconsin-supreme-court/2003/260-Wis-2d-274.md
 659 N.W.2d 875	decisions/wisconsin-supreme-court/2003/260-Wis-2d-277.md
 659 N.W.2d 875	decisions/wisconsin-supreme-court/2003/260-Wis-2d-549.md
@@ -68236,6 +68259,7 @@ reference	path
 665 N.W.2d 170	decisions/wisconsin-supreme-court/2003/263-Wis-2d-106.md
 665 N.W.2d 171	decisions/wisconsin-supreme-court/2003/263-Wis-2d-475.md
 665 N.W.2d 181	decisions/wisconsin-supreme-court/2003/263-Wis-2d-207.md
+665 N.W.2d 197	decisions/wisconsin-supreme-court/2003/2003-WI-101.md
 665 N.W.2d 197	decisions/wisconsin-supreme-court/2003/263-Wis-2d-517.md
 665 N.W.2d 198	decisions/wisconsin-supreme-court/2003/263-Wis-2d-649.md
 665 N.W.2d 211	decisions/wisconsin-supreme-court/2003/263-Wis-2d-675.md
@@ -68729,6 +68753,7 @@ reference	path
 681 N.W.2d 479	decisions/wisconsin-supreme-court/2004/272-Wis-2d-444.md
 681 N.W.2d 500	decisions/wisconsin-supreme-court/2004/272-Wis-2d-488.md
 681 N.W.2d 524	decisions/wisconsin-supreme-court/2004/273-Wis-2d-57.md
+681 N.W.2d 533	decisions/wisconsin-supreme-court/2004/2004-WI-81.md
 681 N.W.2d 533	decisions/wisconsin-supreme-court/2004/273-Wis-2d-103.md
 681 N.W.2d 871	decisions/wisconsin-supreme-court/2004/273-Wis-2d-352.md
 681 N.W.2d 891	decisions/wisconsin-supreme-court/2004/273-Wis-2d-517.md
@@ -71118,6 +71143,7 @@ reference	path
 739 N.W.2d 280	decisions/wisconsin-supreme-court/2007/305-Wis-2d-48.md
 739 N.W.2d 486	decisions/wisconsin-supreme-court/2007/305-Wis-2d-29.md
 739 N.W.2d 488	decisions/wisconsin-supreme-court/2007/305-Wis-2d-65.md
+739 N.W.2d 489	decisions/wisconsin-supreme-court/2007/2007-WI-124.md
 739 N.W.2d 489	decisions/wisconsin-supreme-court/2007/305-Wis-2d-68.md
 739 N.W.2d 53	decisions/wisconsin-supreme-court/2007/2007-WI-122.md
 739 N.W.2d 834	decisions/wisconsin-supreme-court/2007/305-Wis-2d-118.md
@@ -81027,6 +81053,7 @@ reference	path
 926 N.W.2d 710	decisions/wisconsin-supreme-court/2019/926-N-W-2d-710.md
 926 N.W.2d 731	decisions/wisconsin-supreme-court/2019/926-N-W-2d-731.md
 926 N.W.2d 742	decisions/wisconsin-supreme-court/2019/926-N-W-2d-742.md
+926 N.W.2d 756	decisions/wisconsin-supreme-court/2019/2019-WI-46.md
 926 N.W.2d 756	decisions/wisconsin-supreme-court/2019/926-N-W-2d-756.md
 927 N.W.2d 138	decisions/wisconsin-supreme-court/2019/927-N-W-2d-138--cap-12562204.md
 927 N.W.2d 138	decisions/wisconsin-supreme-court/2019/927-N-W-2d-138--cap-12562205.md
@@ -83341,6 +83368,7 @@ reference	path
 98-2552	decisions/wisconsin-supreme-court/2000/232-Wis-2d-749.md
 98-2557	decisions/wisconsin-supreme-court/2001/245-Wis-2d-560.md
 98-2595-CR	decisions/wisconsin-supreme-court/2001/245-Wis-2d-206.md
+98-2710	decisions/wisconsin-supreme-court/2000/2000-WI-34.md
 98-2710	decisions/wisconsin-supreme-court/2000/234-Wis-2d-170.md
 98-2738	decisions/wisconsin-supreme-court/2001/240-Wis-2d-327.md
 98-2746-CR	decisions/wisconsin-supreme-court/2000/236-Wis-2d-339.md
@@ -84335,6 +84363,7 @@ reference	path
 99-3164	decisions/wisconsin-supreme-court/2002/2002-WI-82.md
 99-3165-CR	decisions/wisconsin-supreme-court/2002/255-Wis-2d-98.md
 99-3193	decisions/wisconsin-supreme-court/2001/244-Wis-2d-802.md
+99-3199	decisions/wisconsin-supreme-court/2002/2002-WI-42.md
 99-3199	decisions/wisconsin-supreme-court/2002/252-Wis-2d-145.md
 99-3204-CR	decisions/wisconsin-supreme-court/2002/253-Wis-2d-1.md
 99-3263	decisions/wisconsin-supreme-court/2001/243-Wis-2d-486.md
@@ -131112,6 +131141,7 @@ cl-1890389	decisions/wisconsin-supreme-court/2010/2010-WI-111--cl-1890389.md
 cl-1890392	decisions/wisconsin-supreme-court/2010/2010-WI-111--cl-1890392.md
 cl-1890456	decisions/wisconsin-supreme-court/2010/2010-WI-111--cl-1890456.md
 cl-1910400	decisions/wisconsin-supreme-court/2007/2007-WI-122.md
+cl-1910745	decisions/wisconsin-supreme-court/2007/2007-WI-124.md
 cl-1916762	decisions/wisconsin-supreme-court/2008/2008-WI-40--cl-1916762.md
 cl-1916764	decisions/wisconsin-supreme-court/2008/2008-WI-40--cl-1916764.md
 cl-1916773	decisions/wisconsin-supreme-court/2008/2008-WI-40--cl-1916773.md
@@ -131204,6 +131234,7 @@ cl-1917726	decisions/wisconsin-supreme-court/2008/749-N-W-2d-661--cl-1917726.md
 cl-1917727	decisions/wisconsin-supreme-court/2008/2008-WI-40--cl-1917727.md
 cl-1917749	decisions/wisconsin-supreme-court/2008/2008-WI-40--cl-1917749.md
 cl-1974303	decisions/wisconsin-supreme-court/2003/2003-WI-93.md
+cl-1975339	decisions/wisconsin-supreme-court/2003/2003-WI-101.md
 cl-1975343	decisions/wisconsin-supreme-court/2003/2003-WI-92.md
 cl-1975500	decisions/wisconsin-supreme-court/2003/2003-WI-110.md
 cl-1993065	decisions/wisconsin-supreme-court/2007/2007-WI-134--cl-1993065.md
@@ -131454,6 +131485,7 @@ cl-2021870	decisions/wisconsin-supreme-court/2008/2008-WI-19--cl-2021870.md
 cl-2021881	decisions/wisconsin-supreme-court/2008/2008-WI-19--cl-2021881.md
 cl-2021884	decisions/wisconsin-supreme-court/2008/2008-WI-19--cl-2021884.md
 cl-2021905	decisions/wisconsin-supreme-court/2008/2008-WI-19--cl-2021905.md
+cl-2039157	decisions/wisconsin-supreme-court/2004/2004-WI-81.md
 cl-2043103	decisions/wisconsin-supreme-court/2008/2008-WI-122--cl-2043103.md
 cl-2043135	decisions/wisconsin-supreme-court/2008/2008-WI-122--cl-2043135.md
 cl-2043137	decisions/wisconsin-supreme-court/2008/2008-WI-124--cl-2043137.md
@@ -131842,9 +131874,11 @@ cl-2079540	decisions/wisconsin-supreme-court/2007/731-N-W-2d-635--cl-2079540.md
 cl-2079543	decisions/wisconsin-supreme-court/2007/2007-WI-59--cl-2079543.md
 cl-2079564	decisions/wisconsin-supreme-court/2007/2007-WI-59--cl-2079564.md
 cl-2079572	decisions/wisconsin-supreme-court/2007/731-N-W-2d-636--cl-2079572.md
+cl-2090790	decisions/wisconsin-supreme-court/2000/2000-WI-34.md
 cl-2099626	decisions/wisconsin-supreme-court/2004/689-N-W-2d-59.md
 cl-2099654	decisions/wisconsin-supreme-court/2004/689-N-W-2d-56.md
 cl-2106889	decisions/wisconsin-supreme-court/2004/2004-WI-114.md
+cl-2120858	decisions/wisconsin-supreme-court/2002/2002-WI-42.md
 cl-2121965	decisions/wisconsin-supreme-court/2010/2010-WI-110--cl-2121965.md
 cl-2121968	decisions/wisconsin-supreme-court/2010/2010-WI-110--cl-2121968.md
 cl-2121971	decisions/wisconsin-supreme-court/2010/2010-WI-110--cl-2121971.md
@@ -131966,6 +132000,7 @@ cl-2123040	decisions/wisconsin-supreme-court/2010/2010-WI-110--cl-2123040.md
 cl-2123048	decisions/wisconsin-supreme-court/2010/2010-WI-110--cl-2123048.md
 cl-2123051	decisions/wisconsin-supreme-court/2010/2010-WI-110--cl-2123051.md
 cl-2123061	decisions/wisconsin-supreme-court/2010/787-N-W-2d-846--cl-2123061.md
+cl-2132666	decisions/wisconsin-supreme-court/2003/2003-WI-25.md
 cl-2219732	decisions/wisconsin-supreme-court/2007/2007-WI-120--cl-2219732.md
 cl-2219747	decisions/wisconsin-supreme-court/2007/2007-WI-120--cl-2219747.md
 cl-2219766	decisions/wisconsin-supreme-court/2007/2007-WI-120--cl-2219766.md
@@ -132197,9 +132232,11 @@ cl-2231734	decisions/wisconsin-supreme-court/2007/2007-WI-61--cl-2231734.md
 cl-2231762	decisions/wisconsin-supreme-court/2007/2007-WI-61--cl-2231762.md
 cl-2231770	decisions/wisconsin-supreme-court/2007/2007-WI-61--cl-2231770.md
 cl-2644343	decisions/wisconsin-supreme-court/2013/2013AP001215-D--cl-2644343.md
+cl-2651359	decisions/wisconsin-supreme-court/2014/2012AP000392--cl-2651359.md
 cl-2719222	decisions/wisconsin-supreme-court/2014/2013AP002702-D--cl-2719222.md
 cl-2719223	decisions/wisconsin-supreme-court/2014/2014AP000517-D--cl-2719223.md
 cl-2719759	decisions/wisconsin-supreme-court/2014/2013AP001733-D--cl-2719759.md
+cl-2740254	decisions/wisconsin-supreme-court/2014/2012AP002566--cl-2740254.md
 cl-2744820	decisions/wisconsin-supreme-court/2014/2012AP001652--cl-2744820.md
 cl-2752601	decisions/wisconsin-supreme-court/2014/2013AP001485-D--cl-2752601.md
 cl-4444184	decisions/wisconsin-supreme-court/2017/2015AP001350-D--cl-4444184.md
@@ -132221,6 +132258,7 @@ cl-4469472	decisions/wisconsin-supreme-court/2018/2015AP002506-CR--cl-4469472.md
 cl-4471580	decisions/wisconsin-supreme-court/2018/2015AP002224--cl-4471580.md
 cl-4473500	decisions/wisconsin-supreme-court/2018/2012AP000931-D--cl-4473500.md
 cl-4611747	decisions/wisconsin-supreme-court/2019/2016AP001276-CR--cl-4611747.md
+cl-4614767	decisions/wisconsin-supreme-court/2019/2019-WI-46.md
 cl-4663615	decisions/wisconsin-supreme-court/2019/2019-WI-91.md
 cl-4664033	decisions/wisconsin-supreme-court/2019/2019-WI-92.md
 cl-4671447	decisions/wisconsin-supreme-court/2019/2019-WI-94.md

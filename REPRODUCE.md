@@ -34,3 +34,4 @@ The `same-decision-as` rows of 2026-11-09 whose note says "the same decision in 
 `tools/add_rulings.py wisconsin` made the 6,422 commits. Input: CourtListener's bulk files of 31 December 2026 (opinions, opinion-clusters, citations), with copies and
 wrong courts removed, and the other sources named in the README. A ruling counts as already held when its words match a file here (at least 60% of the six-word runs of the shorter text, both
 120 words or longer), or when the case name agrees and the day, docket or text does too. The last commit updates the index and these pages.
+A second run added 9 more: for a ruling of 150 words or more, at least 30% of its own six-word runs must be in the file (60% where the names differ), or it is not a copy.

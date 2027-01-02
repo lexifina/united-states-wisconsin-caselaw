@@ -6,11 +6,11 @@
   "language": "en",
   "kind": "judgments",
   "history": "in-force",
-  "coverage": "39849 published decisions, one file each, dated the day decided: 38965 with their opinion text and 884 with CAP head matter only (CAP holds no opinion text for them); 147 citations of the US Code linked to united-states/federal/usc.",
+  "coverage": "46271 decisions, one file each, dated the day decided: 45387 with their opinion text and 884 with CAP head matter only (CAP holds no opinion text for them); 147 citations of the US Code linked to united-states/federal/usc; 6422 of the decisions, from 2000 on, come from CourtListener and other sources (README: Rulings added on 2 January 2027).",
   "history_from": "1839-07-01",
-  "record_to": "2026-11-08",
-  "checked_on": "2026-11-09",
-  "record_note": "Court decisions, not laws: each decision is added by one Kind: court commit; a Kind: correction commit (Corrects: the commit it corrects, Corrected: the day) later fixes a file's text or details, dated with the same In-force day, and is credited only with the lines it changed. In-force is the day decided. Commits before 1970 are dated 1970-01-01, a second apart; In-force holds the real day. Read from Wis., Wis. 2d, N.W.2d, Pin., Chand., Bur., Colo. L. Rep.. The head matter (syllabi, headnotes, counsel) is left out: it is the publisher's text, not the court's. Every decision is a published opinion (precedential_status: published); CAP records no other status. CAP is a closed archive (its last volumes are of 2018-2020): no nightly runner appends to this repo. The US Code record holds only some titles, so most statute citations are not linked.",
+  "record_to": "2026-12-22",
+  "checked_on": "2027-01-02",
+  "record_note": "Court decisions, not laws: each decision is added by one Kind: court commit; a Kind: correction commit (Corrects: the commit it corrects, Corrected: the day) later fixes a file's text or details, dated with the same In-force day, and is credited only with the lines it changed. In-force is the day decided. Commits before 1970 are dated 1970-01-01, a second apart; In-force holds the real day. Read from Wis., Wis. 2d, N.W.2d, Pin., Chand., Bur., Colo. L. Rep.. The head matter (syllabi, headnotes, counsel) is left out: it is the publisher's text, not the court's. Every decision from CAP is a published opinion; the others carry the status CourtListener gives. CAP is a closed archive (its last volumes are of 2018-2020): no nightly runner appends to this repo. The US Code record holds only some titles, so most statute citations are not linked.",
   "update": "none: the Caselaw Access Project is a static archive, so no nightly runner is registered",
   "in_force_trailer": "In-force",
   "correction_trailer": "Corrected",
@@ -60,6 +60,19 @@
       "decisions_added": 388,
       "files_corrected": 956,
       "note": "CAP deep-check fixes (README: Corrections)"
+    },
+    {
+      "on": "2027-01-02",
+      "decisions_added": 6422,
+      "files_corrected": 0,
+      "note": "rulings of the state's highest courts since 2000 that CAP does not hold"
     }
-  ]
+  ],
+  "source_added": {
+    "publisher": "CourtListener bulk data (Free Law Project), court websites and open datasets; each file names its own",
+    "url": "https://free.law/",
+    "licence": "free of known copyright restrictions; US-LegalKit CC BY 4.0",
+    "added": 6422,
+    "on": "2027-01-02"
+  }
 }
